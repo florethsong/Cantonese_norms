@@ -36,8 +36,10 @@ Liu, Y., Shu, H., & Li, P. (2007). Word naming and psycholinguistic norms: Chine
     │      data.py # code for clearing and adjusting data format and content
     │      model.py # code for accessing API of target LLMs
     │      prompt.py # code for compiling different prompts
-    │      statistics.py # code for computing statistical test
+    │      analysis.py # code for computing statistical test
     │      visulization.py # code for visualizing the results data
+    │      settings.py # configrations for LLMs
+    │      run.py # execution point
     │      
     └─data
         ├─norms
@@ -51,10 +53,10 @@ Liu, Y., Shu, H., & Li, P. (2007). Word naming and psycholinguistic norms: Chine
         │          
         └─results
             ├─experiment1
-            │      combined.xlsx # results of multiple LLMs (i.e., GPT-4.1 mini, Llama-3-70B-Instruct, Mistral-Small-3.2-24B-Instruct, DeepSeek-V3, Qwen2.5-72B-Instruct) across different variables and prompt settings
+            │      e1_combined.xlsx # results of multiple LLMs (i.e., GPT-4.1 mini, Gemma-2-27B, Llama-3-70B-Instruct, Mistral-Small-3.2-24B-Instruct, DeepSeek-V3, Qwen2.5-72B-Instruct) across different variables and prompt settings
             │      
             ├─experiment2
-            │      combined.xlsx # results of Qwen2.5-7B-Instruct and CantoneseLLMChat-7B across different variables and prompt settings
+            │      e2_combined_test.xlsx # results of Qwen2.5-7B, Qwen2.5-7B-Instruct and CantoneseLLMChat-7B across different variables and prompt settings
             │      
             ├─experiment2_finetune
             │      combined_test.xlsx # (pending) results of finetuned Qwen2.5-7B-Instruct and CantoneseLLMChat-7B across different variables and prompt settings
