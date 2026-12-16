@@ -59,7 +59,7 @@ Liu, Y., Shu, H., & Li, P. (2007). Word naming and psycholinguistic norms: Chine
             │      e2_combined_test.xlsx # results of Qwen2.5-7B, Qwen2.5-7B-Instruct and CantoneseLLMChat-7B across different variables and prompt settings
             │      
             ├─experiment2_finetune
-            │      combined_test.xlsx # results of finetuned Qwen2.5-7B-Instruct and CantoneseLLMChat-7B across different variables and prompt settings
+            │      e2_combined_finetuned.xlsx # results of finetuned Qwen2.5-7B-Instruct and CantoneseLLMChat-7B across different variables and prompt settings
             │      
             └─experiment_same+different
                     @TS_different.xlsx # characters with different scripts across Chinese varieties.
